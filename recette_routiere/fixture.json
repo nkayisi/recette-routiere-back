@@ -1,0 +1,237 @@
+[
+  {
+    "model": "recette_routiere.zone",
+    "pk": 1,
+    "fields": {
+      "nom": "Zone Nord",
+      "code": "ZN001",
+      "description": "Zone couvrant la région nord du pays",
+      "localisation": "Région Nord",
+      "geometrie": "POLYGON((2.225 48.815, 2.469 48.815, 2.469 48.902, 2.225 48.902, 2.225 48.815))",
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.zone",
+    "pk": 2,
+    "fields": {
+      "nom": "Zone Sud",
+      "code": "ZS001",
+      "description": "Zone couvrant la région sud du pays",
+      "localisation": "Région Sud",
+      "geometrie": "POLYGON((1.425 43.600, 1.470 43.600, 1.470 43.650, 1.425 43.650, 1.425 43.600))",
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.zone",
+    "pk": 3,
+    "fields": {
+      "nom": "Zone Est",
+      "code": "ZE001",
+      "description": "Zone couvrant la région est du pays",
+      "localisation": "Région Est",
+      "geometrie": "POLYGON((7.735 48.573, 7.780 48.573, 7.780 48.620, 7.735 48.620, 7.735 48.573))",
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.zone",
+    "pk": 4,
+    "fields": {
+      "nom": "Zone Ouest",
+      "code": "ZO001",
+      "description": "Zone couvrant la région ouest du pays",
+      "localisation": "Région Ouest",
+      "geometrie": "POLYGON((-1.680 48.100, -1.630 48.100, -1.630 48.150, -1.680 48.150, -1.680 48.100))",
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.zone",
+    "pk": 5,
+    "fields": {
+      "nom": "Zone Centre",
+      "code": "ZC001",
+      "description": "Zone couvrant la région centrale du pays",
+      "localisation": "Région Centre",
+      "geometrie": "POLYGON((1.900 47.900, 1.950 47.900, 1.950 47.950, 1.900 47.950, 1.900 47.900))",
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 1,
+    "fields": {
+      "nom": "Poste Péage Nord A1",
+      "description": "Poste de péage principal sur l'autoroute A1 direction nord",
+      "zone": 1,
+      "adresse": "Autoroute A1, Km 45, Zone Nord",
+      "telephone": "+33123456789",
+      "email": "peage.nord.a1@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(2.347 48.8586)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 2,
+    "fields": {
+      "nom": "Poste Péage Nord A2",
+      "description": "Poste de péage secondaire sur l'autoroute A2",
+      "zone": 1,
+      "adresse": "Autoroute A2, Km 30, Zone Nord",
+      "telephone": "+33123456790",
+      "email": "peage.nord.a2@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(2.400 48.870)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 3,
+    "fields": {
+      "nom": "Poste Péage Sud A7",
+      "description": "Poste de péage principal sur l'autoroute A7 direction sud",
+      "zone": 2,
+      "adresse": "Autoroute A7, Km 120, Zone Sud",
+      "telephone": "+33123456791",
+      "email": "peage.sud.a7@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(1.4475 43.625)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 4,
+    "fields": {
+      "nom": "Poste Péage Sud A9",
+      "description": "Poste de péage sur l'autoroute A9",
+      "zone": 2,
+      "adresse": "Autoroute A9, Km 85, Zone Sud",
+      "telephone": "+33123456792",
+      "email": "peage.sud.a9@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(1.450 43.610)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 5,
+    "fields": {
+      "nom": "Poste Péage Est A35",
+      "description": "Poste de péage principal sur l'autoroute A35 direction est",
+      "zone": 3,
+      "adresse": "Autoroute A35, Km 60, Zone Est",
+      "telephone": "+33123456793",
+      "email": "peage.est.a35@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(7.7575 48.5965)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 6,
+    "fields": {
+      "nom": "Poste Péage Ouest A11",
+      "description": "Poste de péage principal sur l'autoroute A11 direction ouest",
+      "zone": 4,
+      "adresse": "Autoroute A11, Km 75, Zone Ouest",
+      "telephone": "+33123456794",
+      "email": "peage.ouest.a11@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(-1.655 48.125)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 7,
+    "fields": {
+      "nom": "Poste Péage Centre A10",
+      "description": "Poste de péage principal sur l'autoroute A10 zone centrale",
+      "zone": 5,
+      "adresse": "Autoroute A10, Km 95, Zone Centre",
+      "telephone": "+33123456795",
+      "email": "peage.centre.a10@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(1.925 47.925)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 8,
+    "fields": {
+      "nom": "Poste Péage Centre A71",
+      "description": "Poste de péage secondaire sur l'autoroute A71",
+      "zone": 5,
+      "adresse": "Autoroute A71, Km 110, Zone Centre",
+      "telephone": "+33123456796",
+      "email": "peage.centre.a71@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(1.910 47.935)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 9,
+    "fields": {
+      "nom": "Poste Contrôle Nord PC1",
+      "description": "Poste de contrôle et vérification zone nord",
+      "zone": 1,
+      "adresse": "Route Nationale 1, Km 15, Zone Nord",
+      "telephone": "+33123456797",
+      "email": "controle.nord.pc1@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(2.300 48.850)",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recette_routiere.poste",
+    "pk": 10,
+    "fields": {
+      "nom": "Poste Contrôle Sud PC2",
+      "description": "Poste de contrôle et vérification zone sud",
+      "zone": 2,
+      "adresse": "Route Nationale 7, Km 25, Zone Sud",
+      "telephone": "+33123456798",
+      "email": "controle.sud.pc2@recette-routiere.com",
+      "responsable": null,
+      "position": "POINT(1.440 43.615)",
+      "is_active": false,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  }
+]

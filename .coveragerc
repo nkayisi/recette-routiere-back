@@ -1,0 +1,25 @@
+[run]
+source = authentication
+omit = 
+    */migrations/*
+    */tests/*
+    */test_*.py
+    manage.py
+    setup.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    @abstractmethod
+    @abc.abstractmethod
+    if 0:
+    if False:
+    if settings.DEBUG
+
+[html]
+directory = htmlcov
